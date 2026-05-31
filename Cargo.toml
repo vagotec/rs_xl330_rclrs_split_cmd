@@ -1,0 +1,14 @@
+[package]
+name = "rs_xl330_rclrs_split_cmd"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "xl330_split_cmd_node"
+path = "src/main.rs"
+
+[dependencies]
+rclrs = "0.7"
+xl330_interfaces = { path = "../../install/xl330_interfaces/share/xl330_interfaces/rust" }
+rustypot = "1.5.0"
+serialport = "4.6"

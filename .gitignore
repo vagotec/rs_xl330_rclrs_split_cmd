@@ -1,0 +1,11 @@
+target/
+build/
+install/
+log/
+
+*.swp
+*.tmp
+.DS_Store
+
+.vscode/
+.idea/

@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>rs_xl330_rclrs_split_cmd</name>
+  <version>0.1.0</version>
+  <description>Control ROBOTIS XL330 servo with separated direction and angle command</description>
+
+  <maintainer email="sarvg@web.de">sarvg</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cargo</buildtool_depend>
+
+  <depend>rclrs</depend>
+  <depend>xl330_interfaces</depend>
+
+  <export>
+    <build_type>ament_cargo</build_type>
+  </export>
+</package>
